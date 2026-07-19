@@ -1,1 +1,88 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.comment-form,
+.comment-list {
+  display: grid;
+  gap: 16px;
+}
+
+.comment-form {
+  margin-bottom: 24px;
+}
+
+textarea {
+  width: 100%;
+  padding: 8px;
+  resize: vertical;
+}
+
+.comment {
+  display: flex;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid;
+}
+
+.comment img,
+.avatar {
+  width: 56px;
+  height: 56px;
+  flex: 0 0 56px;
+}
+
+.comment img {
+  object-fit: cover;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  border: 1px solid;
+}
+
+.comment-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.comment-meta,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.comment-meta {
+  margin-bottom: 8px;
+}
+
+.comment p {
+  margin: 0 0 12px;
+}
+
+.error {
+  font-weight: 700;
+}
